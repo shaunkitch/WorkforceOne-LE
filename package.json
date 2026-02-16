@@ -37,7 +37,7 @@
     "framer-motion": "^12.25.0",
     "html5-qrcode": "^2.3.8",
     "lucide-react": "^0.379.0",
-    "next": "14.2.3",
+    "next": "14.2.35",
     "openai": "^6.16.0",
     "papaparse": "^5.5.3",
     "pdf-parse": "^2.4.5",
